@@ -1,2 +1,2 @@
 # ccalab
-cca lab repository
+CCA lab repository
